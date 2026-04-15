@@ -32,7 +32,9 @@ This project analyzes inventory availability and demand to identify operational 
 
 ## Dashboard Preview
 
-Screenshots/dashboard_demand_supply_analysis.png.png
+<img width="1734" height="736" alt="Screenshot 2026-04-15 123713" src="https://github.com/user-attachments/assets/b6f6f115-e48f-41c9-b0f8-663192c6e53b" />
 
-Screenshots/dashboard_demand_supply_analysis.png.png			
+
+<img width="1730" height="735" alt="Screenshot 2026-04-15 123800" src="https://github.com/user-attachments/assets/4be09821-340d-4d8b-b4e0-7629ba9d0fd5" />
+		
 					
